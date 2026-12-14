@@ -1,6 +1,6 @@
 {
   "scientific_baseline_sha256": "f3f9239f9989353e8083b1234892624a850017b8bdc60d014e9825ba6e083ef3",
-  "snapshot_date": "2026-10-13",
+  "snapshot_date": "2026-12-15",
   "files": [
     {
       "path": ".gitattributes",
@@ -9,13 +9,13 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 87,
-      "sha256": "1484e5fa26bcaccfe6beba8c091920c50600007bf09fbbf4cbb9dd1d25d23b5c"
+      "bytes": 257,
+      "sha256": "fdbcd83ce866d12f721d2bb85cb00e75555ce1b8afbd1397834bd4aabfcfabdd"
     },
     {
       "path": "0_admin/CONTROLLED_MATERIALS.md",
-      "bytes": 1600,
-      "sha256": "a72644c1ea43d0ac6d3cafb1e1599936a127416213a94d7daaf00abbf32f8911"
+      "bytes": 1723,
+      "sha256": "a3fc552352ca98a0b7d1cf4a4b2914259681050d5d9dd9606adf452d54572600"
     },
     {
       "path": "0_admin/README.md",
@@ -94,8 +94,8 @@
     },
     {
       "path": "2_code/README.md",
-      "bytes": 1162,
-      "sha256": "e8da4957336a7ee9d8935bb359d1c0de68596e6bed9f8fa1d9779d44d4ac6c58"
+      "bytes": 1205,
+      "sha256": "e9ff8bbb2be8bb97f2020758a4d17420d89ec389acb3fafb2b1000742915921c"
     },
     {
       "path": "2_code/verify_release.py",
@@ -289,8 +289,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4532,
-      "sha256": "0596c73dae8b6d0c59e06c43d5a89c4d7ed5383f3c35bc59acdc44cbd518c8e6"
+      "bytes": 6363,
+      "sha256": "da5b34b2ea6b9c06859714b00857a68e9b401eaf5d27c582930cf06047657dbf"
     },
     {
       "path": "6_release/HI_20261018/ESM_1.pdf",
@@ -346,6 +346,171 @@
       "path": "6_release/HI_20261018/SHA256SUMS.txt",
       "bytes": 833,
       "sha256": "eb9ad3f5bcddbae72c89d4f91f3ee86865c66d354729dd6be440752d5d58e02f"
+    },
+    {
+      "path": "2_code/mimic_iv_screening/README.md",
+      "bytes": 2334,
+      "sha256": "182be92e4faa6cfcc669e707cb5bd807f23b5fdfdc5b660ca8400c16b32aa9e1"
+    },
+    {
+      "path": "2_code/mimic_iv_screening/screen_mimic_iv.sql",
+      "bytes": 7436,
+      "sha256": "d1f1cd582511f332db8e532a35ab792c57d403e6b75bbbf3ab010174107e722e"
+    },
+    {
+      "path": "2_code/revision-20261125/ENVIRONMENT.md",
+      "bytes": 1074,
+      "sha256": "21631aa4e208425b58d6a11500c36ff3f66e06c89b8ccfea0e6934adeb60ca80"
+    },
+    {
+      "path": "2_code/revision-20261125/LASSO_final_coefficients.csv",
+      "bytes": 609,
+      "sha256": "7fb9fe54c08f552fe0e82a4a99fc02520da268b020f5895ab1147c756493708e"
+    },
+    {
+      "path": "2_code/revision-20261125/derived_predictor_definitions.csv",
+      "bytes": 1333,
+      "sha256": "65c3c3fe5a73b4d93fee6e0829e86f067a6bb30c7fa8eebf365c0ee9718e1527"
+    },
+    {
+      "path": "2_code/revision-20261125/evaluate_core4.py",
+      "bytes": 3599,
+      "sha256": "151c4371e8cae923de10cc26ffdb55ea25b8aea20b93afe908cba072c8917697"
+    },
+    {
+      "path": "2_code/revision-20261125/fit_nested_legacy_model.R",
+      "bytes": 5880,
+      "sha256": "2f205f031e58c2c925a174efc6c8d789e405f8ff05280a884acbf2255226ba67"
+    },
+    {
+      "path": "2_code/revision-20261125/fit_nested_lightgbm.R",
+      "bytes": 6306,
+      "sha256": "13e9e102d921eeb3746d834cbb5010dca3fb9ddcdcf66fc5410d4c46376c26a1"
+    },
+    {
+      "path": "2_code/revision-20261125/fit_nested_meld_benchmark.R",
+      "bytes": 4252,
+      "sha256": "cd737f52d6a98e70472ff9cf17fcbdec09f2ff5aa98ae0b9f47ccd19ee0be953"
+    },
+    {
+      "path": "2_code/revision-20261125/fixed_final_parameters.csv",
+      "bytes": 1736,
+      "sha256": "f550d5c36bfabd8aa1c356c83e4560e95b639e287996f054e3cbe02dcb64be6a"
+    },
+    {
+      "path": "2_code/revision-20261125/fixed_impute.R",
+      "bytes": 7243,
+      "sha256": "f44ce578641d12184df22c5841545a2e4a64dbc677a6ef0f52ec4b548c1842f9"
+    },
+    {
+      "path": "2_code/revision-20261125/fixed_model.R",
+      "bytes": 12381,
+      "sha256": "3ba9fdec7aa0fb409c9828e6728b68a82fed61f95114b7781d4148d68be70261"
+    },
+    {
+      "path": "2_code/revision-20261125/fixed_select.R",
+      "bytes": 7809,
+      "sha256": "b60e370ea4bc9040c23c99ed2bc3294ba50d34d5b1382b52067b5e1e52e9b913"
+    },
+    {
+      "path": "2_code/revision-20261125/flow_figure_primitives.py",
+      "bytes": 8098,
+      "sha256": "3f115d023e40c8d3d47420ff04ebf7a738cdf6c113e1fc34876a4c6c9ad5dba4"
+    },
+    {
+      "path": "2_code/revision-20261125/flow_layout.json",
+      "bytes": 2703,
+      "sha256": "f06e80289c00f345ccf76cfebc2eec826bc4ba7640a44e73c32dc99e6a9e43bc"
+    },
+    {
+      "path": "2_code/revision-20261125/frozen_metrics.py",
+      "bytes": 8224,
+      "sha256": "fd88a0f84461ca901c5db6749674f8f54bd25f0e2cc83127b7effc6c3c04f0b5"
+    },
+    {
+      "path": "2_code/revision-20261125/lightgbm_learner.R",
+      "bytes": 2858,
+      "sha256": "8d1884a153d6101517340e582ea4efe1ddaed8a88c94cfb3a086a0dc563adfe3"
+    },
+    {
+      "path": "2_code/revision-20261125/lightgbm_seeds.R",
+      "bytes": 298,
+      "sha256": "8a1a83e0d8884e1be162df3ea220fc26027c52d94aa444dddbd036dba75728f0"
+    },
+    {
+      "path": "2_code/revision-20261125/make_fixed_folds.R",
+      "bytes": 760,
+      "sha256": "01b3f2db7d6a49e995f83d834c9e612706064b73d5b9f092652d3fde62336393"
+    },
+    {
+      "path": "2_code/revision-20261125/model_reference.R",
+      "bytes": 2526,
+      "sha256": "3b7e694e93428893b5a8c94cd5057b1f3db207af2ad9b1effcdb8436ef302c6d"
+    },
+    {
+      "path": "2_code/revision-20261125/nested_common.R",
+      "bytes": 4143,
+      "sha256": "68fc254c59f7efae0570270c3a5ee8ce771198adbe0c38a845d3cc95d9797223"
+    },
+    {
+      "path": "2_code/revision-20261125/original_lightgbm_learner.R",
+      "bytes": 2858,
+      "sha256": "8d1884a153d6101517340e582ea4efe1ddaed8a88c94cfb3a086a0dc563adfe3"
+    },
+    {
+      "path": "2_code/revision-20261125/prepare_nested_repeat.R",
+      "bytes": 8682,
+      "sha256": "f696db0a4f70396d5a18817b0e8e7b9d35caec56effc3e596689ce46c7f0dda3"
+    },
+    {
+      "path": "2_code/revision-20261125/preprocessing_reference.R",
+      "bytes": 3447,
+      "sha256": "3b08c4894fb1584ab83a80224f6fa451903ebc79d80de92126d1e60062469aa3"
+    },
+    {
+      "path": "2_code/revision-20261125/requirements.txt",
+      "bytes": 44,
+      "sha256": "588d30b23045d9d0327fabff6470e4f41f082f63c603294c9151f97f2a2a0d05"
+    },
+    {
+      "path": "2_code/revision-20261125/score_core4.R",
+      "bytes": 2288,
+      "sha256": "e56f25e5702c3df481fac0b76e4475fc06c3ca45eb16f9336652a4208fa2d541"
+    },
+    {
+      "path": "2_code/revision-20261125/smoke_models.R",
+      "bytes": 3375,
+      "sha256": "ba1ea5d93a5b7772252a4ad9453d5e86c1b40b4f7bd3ae549ab9b97661619a20"
+    },
+    {
+      "path": "2_code/revision-20261125/synthetic_Core4_expected.csv",
+      "bytes": 270,
+      "sha256": "2ea7613e58024d1a6b410438cab029e5c815a255928eacdad9879cc513106bb8"
+    },
+    {
+      "path": "2_code/revision-20261125/synthetic_Core4_input.csv",
+      "bytes": 95,
+      "sha256": "eba36517e95573e9eb29e83d79c625b7fcb760257b68a878892e00f2b4cf7092"
+    },
+    {
+      "path": "2_code/revision-20261125/synthetic_evaluation.csv",
+      "bytes": 642,
+      "sha256": "431d9c516b83501f8b5378eee531055277712c6a65c9b2166c2c70df814e4774"
+    },
+    {
+      "path": "6_release/revision-20261125/README.md",
+      "bytes": 7288,
+      "sha256": "9d266f1f2cdc0a1cbd45979f934cf5f2fe8c30b5d44842fc06213cfe3e69b48c"
+    },
+    {
+      "path": "6_release/revision-20261125/cohort_summary.csv",
+      "bytes": 311,
+      "sha256": "b7ce3337b6c5869e77d5153f1a6e7f3f611e7edf25b3935335f6c6969fb6136a"
+    },
+    {
+      "path": "6_release/revision-20261125/core4_auroc.csv",
+      "bytes": 530,
+      "sha256": "51a3a23df838bb72358d8ee809c8afbc69fa233b4e0b7430c7bdca8b83bb50c4"
     }
   ]
 }
