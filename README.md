@@ -2,9 +2,13 @@
 
 [Reproducibility release](https://github.com/ysh1017/hbv-cirrhosis-1y-readmission/releases/tag/reproducibility-20261129) · [Study cohorts, code and aggregate results](6_release/revision-20261125/README.md) · [Reproducibility code](2_code/revision-20261125).
 
+[MIMIC-IV screening and 365-day admission search](2_code/mimic_iv_screening/README.md) · [PostgreSQL query](2_code/mimic_iv_screening/screen_mimic_iv.sql)
+
+This supplement reconstructs the broad screening step and lists subsequent admissions for clinical review. Final eligibility and outcome classification required clinical adjudication. To run the query, obtain [authorized access to MIMIC-IV v3.1](https://physionet.org/content/mimiciv/3.1/) and follow the applicable Data Use Agreement. The supplement contains no patient-level data.
+
 The Chinese cohort comprised 453 patients, with 317 in development and 136 in fixed internal validation. There were 193 target events. The exploratory MIMIC-IV evaluation used 102 eligible index hospitalizations from 50 patients. External results informed model selection and are exploratory. The first eligible index analysis includes the same 50 patients once each. Clinical records, trained model objects and restricted MIMIC-IV data are held in authorized environments. See the [repository rights and use notice](0_admin/RIGHTS_AND_USE.md).
 
-国内队列包括453名患者，其中开发集317名，固定内部验证集136名。上方链接提供复现代码、合成示例和研究汇总结果。
+国内队列包括453名患者，其中开发集317名，固定内部验证集136名。上方链接提供复现代码、合成示例和研究汇总结果。新增的 [MIMIC-IV 筛选 SQL](2_code/mimic_iv_screening/README.md) 可检索候选索引住院及出院后 365 天内的后续住院。最终入组与结局分类仍需临床审核。
 
 ## Archived October releases
 
@@ -43,7 +47,7 @@ The Chinese cohort comprised 453 patients, with 317 in development and 136 in fi
 
 公开表格保留论文显示精度，不是患者级数据，也不是全精度预测。仓库不含患者姓名、住院号、MIMIC患者键、逐例预测、抽样患者索引、原始病历、模型训练对象或访问凭据。大体积或受限资料用[内容与作用说明](0_admin/CONTROLLED_MATERIALS.md)代替。
 
-为保持当前结果导向，本仓库不发布研究任务指令、聊天记录、MIMIC筛选SQL、历史流水线、已替代的探索性结果。`2_code`不被宣称为可重跑完整研究的分析流水线。
+2026 年 10 月的归档版本未包含 MIMIC-IV 筛选 SQL。新版筛选代码见本页顶部。仓库不公开研究任务指令、聊天记录、历史流水线或已替代的探索性结果。`2_code`不被宣称为可重跑完整研究的分析流水线。
 
 本次整理未重新训练、预测、插补、重采样或计算任何研究指标；未改动论文科学内容。公开共享不表示论文已被期刊接收，也不将研究模型作为已验证的临床决策工具。未新增开放许可，见[使用说明](0_admin/RIGHTS_AND_USE.md)。
 
